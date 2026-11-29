@@ -6,6 +6,7 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ### 2026-11
 
+- [2026-11-30](knowledge/2026-11/2026-11-30.md) — Pha chế barista
 - [2026-11-29](knowledge/2026-11/2026-11-29.md) — Ngôn ngữ ký hiệu, Làm bánh, Bơi lội, Nấu ăn, Thiết kế nội thất
 - [2026-11-28](knowledge/2026-11/2026-11-28.md) — Tiếng Phần Lan, Tiếng Trung Quốc, Mã Morse, Sơ cấp cứu, Nhiếp ảnh
 - [2026-11-27](knowledge/2026-11/2026-11-27.md) — Làm bánh, Nấu ăn, Bơi lội, Thiết kế nội thất, Pha chế barista
