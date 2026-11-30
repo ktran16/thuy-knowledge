@@ -4,6 +4,10 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ## Mục lục
 
+### 2026-12
+
+- [2026-12-01](knowledge/2026-12/2026-12-01.md) — Mã Morse
+
 ### 2026-11
 
 - [2026-11-30](knowledge/2026-11/2026-11-30.md) — Pha chế barista, Tiếng Phần Lan, Nhiếp ảnh, Tiếng Trung Quốc, Sơ cấp cứu
