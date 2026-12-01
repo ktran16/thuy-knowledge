@@ -6,7 +6,7 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ### 2026-12
 
-- [2026-12-01](knowledge/2026-12/2026-12-01.md) — Mã Morse, Ngôn ngữ ký hiệu, Làm bánh
+- [2026-12-01](knowledge/2026-12/2026-12-01.md) — Mã Morse, Ngôn ngữ ký hiệu, Làm bánh, Nấu ăn
 
 ### 2026-11
 
