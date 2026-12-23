@@ -6,7 +6,7 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ### 2026-12
 
-- [2026-12-23](knowledge/2026-12/2026-12-23.md) — Ngôn ngữ ký hiệu, Bơi lội, Làm bánh
+- [2026-12-23](knowledge/2026-12/2026-12-23.md) — Ngôn ngữ ký hiệu, Bơi lội, Làm bánh, Pha chế barista
 - [2026-12-22](knowledge/2026-12/2026-12-22.md) — Nấu ăn, Nhiếp ảnh, Thiết kế nội thất, Mã Morse, Tiếng Trung Quốc
 - [2026-12-21](knowledge/2026-12/2026-12-21.md) — Bơi lội, Làm bánh, Pha chế barista, Sơ cấp cứu, Tiếng Phần Lan
 - [2026-12-20](knowledge/2026-12/2026-12-20.md) — Thiết kế nội thất, Mã Morse, Tiếng Trung Quốc, Nhiếp ảnh, Ngôn ngữ ký hiệu
