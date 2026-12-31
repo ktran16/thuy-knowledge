@@ -6,7 +6,7 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ### 2026-12
 
-- [2026-12-31](knowledge/2026-12/2026-12-31.md) — Tiếng Phần Lan, Thiết kế nội thất, Nhiếp ảnh
+- [2026-12-31](knowledge/2026-12/2026-12-31.md) — Tiếng Phần Lan, Thiết kế nội thất, Nhiếp ảnh, Ngôn ngữ ký hiệu
 - [2026-12-30](knowledge/2026-12/2026-12-30.md) — Bơi lội, Pha chế barista, Sơ cấp cứu, Nấu ăn, Mã Morse
 - [2026-12-29](knowledge/2026-12/2026-12-29.md) — Thiết kế nội thất, Nhiếp ảnh, Tiếng Trung Quốc, Làm bánh, Ngôn ngữ ký hiệu
 - [2026-12-28](knowledge/2026-12/2026-12-28.md) — Bơi lội, Sơ cấp cứu, Nấu ăn, Tiếng Phần Lan, Mã Morse
