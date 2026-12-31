@@ -4,6 +4,10 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ## Mục lục
 
+### 2027-01
+
+- [2027-01-01](knowledge/2027-01/2027-01-01.md) — Làm bánh
+
 ### 2026-12
 
 - [2026-12-31](knowledge/2026-12/2026-12-31.md) — Tiếng Phần Lan, Thiết kế nội thất, Nhiếp ảnh, Ngôn ngữ ký hiệu, Tiếng Trung Quốc
