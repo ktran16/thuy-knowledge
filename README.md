@@ -6,7 +6,7 @@ Kho tri thức thực dụng hằng ngày, mỗi ngày một file, bổ sung t�
 
 ### 2027-01
 
-- [2027-01-02](knowledge/2027-01/2027-01-02.md) — Nấu ăn, Mã Morse, Tiếng Phần Lan, Tiếng Trung Quốc
+- [2027-01-02](knowledge/2027-01/2027-01-02.md) — Nấu ăn, Mã Morse, Tiếng Phần Lan, Tiếng Trung Quốc, Thiết kế nội thất
 - [2027-01-01](knowledge/2027-01/2027-01-01.md) — Làm bánh, Bơi lội, Ngôn ngữ ký hiệu, Pha chế barista, Sơ cấp cứu
 
 ### 2026-12
